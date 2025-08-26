@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Email Validator</title>
+</head>
+<body>
+    <h1>Email Validator</h1>
+    <form method="POST">
+        <label>Enter Email:</label><br>
+        <input type="text" name="email" value="{{ email }}"><br><br>
+        <input type="submit" value="Validate">
+    </form>
+
+    {% if result %}
+        <h3>Result: {{ result }}</h3>
+    {% endif %}
+
+    <p><a href="/">Back to Regex Matcher</a></p>
+</body>
+</html>
